@@ -62,3 +62,4 @@ Pick one destination folder on day one and keep every export going there, so you
 Anytrans 9 is a product of iMobie Inc. iPhone and iTunes are trademarks of Apple Inc. Behaviour described here reflects the user's own workflow on Windows 10 and 11 and may differ across releases.
 
 <!-- m:b3df44b470 -->
+
